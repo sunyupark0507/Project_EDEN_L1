@@ -1,0 +1,11 @@
+# Unused unoptimized originals (web uses assets/optimized/ only)
+assets/w11/
+assets/storyboard/
+assets/video/
+assets/characters/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
