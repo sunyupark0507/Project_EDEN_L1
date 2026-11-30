@@ -117,65 +117,13 @@
     </button>
   </header>
 
-  <!-- Floating Side Index Tabs (Follows Scroll + Scroll Spy) -->
-  <nav class="floating-index" id="floatingIndex" aria-label="플로팅 섹션 인덱스">
-    <div class="floating-index__head">
-      <span class="mono-tiny">INDEX</span>
-      <span class="floating-index__pct" id="scrollProgressPct">0%</span>
-    </div>
-
-    <div class="floating-index__track">
-      <div class="floating-index__progress" id="scrollProgressBar" aria-hidden="true"></div>
-
-      <button type="button" class="side-tab is-active" data-nav-tab="overview" aria-current="true">
-        <span class="side-tab__num">01</span>
-        <span class="side-tab__text">
-          <strong>OVERVIEW</strong>
-          <small>Cover &amp; Intro</small>
-        </span>
-      </button>
-
-      <button type="button" class="side-tab" data-nav-tab="lore">
-        <span class="side-tab__num">02</span>
-        <span class="side-tab__text">
-          <strong>LORE &amp; STORY</strong>
-          <small>Worldview · Synopsis</small>
-        </span>
-      </button>
-
-      <button type="button" class="side-tab" data-nav-tab="archive">
-        <span class="side-tab__num">03</span>
-        <span class="side-tab__text">
-          <strong>FILM &amp; ARCHIVE</strong>
-          <small>Film · 2.5D Spiral</small>
-        </span>
-      </button>
-
-      <button type="button" class="side-tab" data-nav-tab="characters">
-        <span class="side-tab__num">04</span>
-        <span class="side-tab__text">
-          <strong>CHARACTERS</strong>
-          <small>Luna · Toto · Art</small>
-        </span>
-      </button>
-
-      <button type="button" class="side-tab" data-nav-tab="process">
-        <span class="side-tab__num">05</span>
-        <span class="side-tab__text">
-          <strong>PROCESS</strong>
-          <small>Visor Logs</small>
-        </span>
-      </button>
-    </div>
-  </nav>
-
   <!-- Scrollable Main Stage -->
   <main class="workspace-stage" id="mainMagazine">
 
       <!-- ==================================================================
-           SECTION 01 : OVERVIEW (Cover Visual + Hero Clash + Device Preview)
+           FULL-BLEED TOP HERO COVER (100% Full Width)
            ================================================================== -->
-      <section class="eden-section" id="panel-overview" data-section="overview">
+      <section class="eden-section eden-section--hero" id="panel-overview" data-section="overview">
         <div class="overview-hero-banner">
           <div class="cover-stage">
             <img
@@ -231,33 +179,80 @@
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="stage-bounds">
-          <div class="overview-intro-single">
-            <div class="overview-meta-tags">
-              <span class="overview-tag overview-tag--accent">SHORT FILM ARCHIVE</span>
-              <span class="overview-tag">01:25 FULL FILM</span>
-              <span class="overview-tag">21 STORYBOARD CUTS</span>
+      <!-- ==================================================================
+           BELOW-HERO BODY: Compact Floating Index (Left) + Content (Right)
+           ================================================================== -->
+      <div class="content-with-index">
+        <!-- Compact Floating Side Index (Sticks & Follows Scroll Below Hero) -->
+        <aside class="floating-index-col" aria-label="플로팅 섹션 인덱스">
+          <nav class="floating-index" id="floatingIndex">
+            <div class="floating-index__head">
+              <span class="mono-tiny">INDEX</span>
+              <span class="floating-index__pct" id="scrollProgressPct">0%</span>
             </div>
 
-            <p class="overview-logline">
-              폐허 속 실험실에서 깨어난 안드로이드 루나와 조수 로봇 토토의 여정을 담은 단편 영상 &amp; 스토리보드 아카이브입니다.
-            </p>
+            <div class="floating-index__track">
+              <div class="floating-index__progress" id="scrollProgressBar" aria-hidden="true"></div>
 
-            <div class="quick-nav-pills">
-              <button type="button" class="vbar-btn vbar-btn--accent" id="heroWatchFilmLink">
-                WATCH FILM (01:25) ▶
+              <button type="button" class="side-tab is-active" data-nav-tab="overview" aria-current="true">
+                <span class="side-tab__num">01</span>
+                <strong class="side-tab__label">OVERVIEW</strong>
               </button>
-              <button type="button" class="vbar-btn" data-nav-tab="lore" data-subtab="worldview">
-                세계관 · 스토리 보기 →
+
+              <button type="button" class="side-tab" data-nav-tab="lore">
+                <span class="side-tab__num">02</span>
+                <strong class="side-tab__label">LORE &amp; STORY</strong>
               </button>
-              <button type="button" class="vbar-btn" data-nav-tab="archive" data-subtab="spiral">
-                2.5D 나선 아카이브 →
+
+              <button type="button" class="side-tab" data-nav-tab="archive">
+                <span class="side-tab__num">03</span>
+                <strong class="side-tab__label">FILM &amp; ARCHIVE</strong>
               </button>
+
+              <button type="button" class="side-tab" data-nav-tab="characters">
+                <span class="side-tab__num">04</span>
+                <strong class="side-tab__label">CHARACTERS</strong>
+              </button>
+
+              <button type="button" class="side-tab" data-nav-tab="process">
+                <span class="side-tab__num">05</span>
+                <strong class="side-tab__label">PROCESS</strong>
+              </button>
+            </div>
+          </nav>
+        </aside>
+
+        <div class="content-sections-col">
+          <!-- Overview Intro Block -->
+          <div class="overview-intro-wrap">
+            <div class="stage-bounds">
+              <div class="overview-intro-single">
+                <div class="overview-meta-tags">
+                  <span class="overview-tag overview-tag--accent">SHORT FILM ARCHIVE</span>
+                  <span class="overview-tag">01:25 FULL FILM</span>
+                  <span class="overview-tag">21 STORYBOARD CUTS</span>
+                </div>
+
+                <p class="overview-logline">
+                  폐허 속 실험실에서 깨어난 안드로이드 루나와 조수 로봇 토토의 여정을 담은 단편 영상 &amp; 스토리보드 아카이브입니다.
+                </p>
+
+                <div class="quick-nav-pills">
+                  <button type="button" class="vbar-btn vbar-btn--accent" id="heroWatchFilmLink">
+                    WATCH FILM (01:25) ▶
+                  </button>
+                  <button type="button" class="vbar-btn" data-nav-tab="lore" data-subtab="worldview">
+                    세계관 · 스토리 보기 →
+                  </button>
+                  <button type="button" class="vbar-btn" data-nav-tab="archive" data-subtab="spiral">
+                    2.5D 나선 아카이브 →
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
 
       <!-- ==================================================================
            SECTION 02 : LORE & STORY (Sub-tabs + Dropdown Accordions)
@@ -705,6 +700,8 @@
           </footer>
         </div>
       </section>
+        </div><!-- /.content-sections-col -->
+      </div><!-- /.content-with-index -->
 
     </main>
 

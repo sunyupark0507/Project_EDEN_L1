@@ -181,7 +181,8 @@
     const probeY = window.scrollY + window.innerHeight * 0.34;
     let current = sections[0]?.dataset.section || "overview";
     for (const sec of sections) {
-      if (sec.offsetTop <= probeY) {
+      const top = sec.getBoundingClientRect().top + window.scrollY;
+      if (top <= probeY) {
         current = sec.dataset.section;
       }
     }
